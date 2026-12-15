@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f8fc">
+    <meta name="description" content="The personal portfolio of Kirthikaa S, a student interested in web development and programming.">
+    <title>Kirthikaa S | Personal Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ink: "#182230",
+                        muted: "#687386",
+                        violet: "#7458e8",
+                        mint: "#b8f1df"
+                    },
+                    fontFamily: {
+                        sans: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"]
+                    },
+                    boxShadow: {
+                        card: "0 24px 70px -38px rgba(34, 39, 68, .25)"
+                    }
+                }
+            }
+        };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root { color-scheme: light; }
+        body { font-family: "DM Sans", sans-serif; }
+        h1, h2, h3, .brand { font-family: "Manrope", sans-serif; }
+        .hero-grid {
+            background-image: radial-gradient(rgba(116, 88, 232, .13) .8px, transparent .8px);
+            background-size: 19px 19px;
+            mask-image: linear-gradient(to bottom, black, transparent 90%);
+        }
+        .reveal { opacity: 0; transform: translateY(20px); transition: opacity .65s ease, transform .65s ease; }
+        .reveal.is-visible { opacity: 1; transform: translateY(0); }
+        .float { animation: float 5s ease-in-out infinite; }
+        .soft-pulse { animation: soft-pulse 3s ease-in-out infinite; }
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+        @keyframes soft-pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(116, 88, 232, .18); } 50% { box-shadow: 0 0 0 9px rgba(116, 88, 232, 0); } }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+            .reveal { opacity: 1; transform: none; }
+        }
+    </style>
+</head>
+<body class="bg-[#f7f8fc] text-ink antialiased selection:bg-violet/15 selection:text-violet">
+    <a href="#main" class="sr-only z-50 rounded-full bg-ink px-4 py-2 text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4">Skip to content</a>
+
+    <header class="sticky top-0 z-40 border-b border-slate-200/70 bg-[#f7f8fc]/85 backdrop-blur-xl">
+        <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 sm:px-8" aria-label="Main navigation">
+            <a href="#home" class="brand flex items-center gap-3 text-base font-extrabold tracking-tight" aria-label="Kirthikaa S, home">
+                <span class="grid h-10 w-10 place-items-center rounded-2xl bg-ink text-sm text-white shadow-lg shadow-slate-900/10">KS</span>
+                <span>Kirthikaa <span class="text-violet">S.</span></span>
+            </a>
+            <button id="menu-button" class="grid h-10 w-10 place-items-center rounded-xl border border-slate-200 bg-white text-ink md:hidden" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+            </button>
+            <div class="hidden items-center gap-8 text-sm font-semibold text-muted md:flex">
+                <a class="transition hover:text-violet" href="#home">Home</a>
+                <a class="transition hover:text-violet" href="#about">About</a>
+                <a class="transition hover:text-violet" href="#education">Education</a>
+                <a class="rounded-full bg-ink px-5 py-2.5 text-white shadow-lg shadow-slate-900/10 transition hover:-translate-y-0.5 hover:bg-violet" href="#contact">Contact me <span aria-hidden="true">↗</span></a>
+            </div>
+        </nav>
+        <div id="mobile-menu" class="hidden border-t border-slate-200/70 bg-[#f7f8fc] px-5 py-3 md:hidden">
+            <div class="mx-auto flex max-w-6xl flex-col gap-1 text-sm font-semibold text-muted">
+                <a class="rounded-xl px-3 py-2.5 hover:bg-white hover:text-violet" href="#home">Home</a>
+                <a class="rounded-xl px-3 py-2.5 hover:bg-white hover:text-violet" href="#about">About</a>
+                <a class="rounded-xl px-3 py-2.5 hover:bg-white hover:text-violet" href="#education">Education</a>
+                <a class="rounded-xl px-3 py-2.5 hover:bg-white hover:text-violet" href="#contact">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <section id="home" class="relative isolate overflow-hidden">
+            <div class="hero-grid pointer-events-none absolute inset-0 -z-10"></div>
+            <div class="pointer-events-none absolute -right-36 top-12 -z-10 h-96 w-96 rounded-full bg-violet/10 blur-3xl"></div>
+            <div class="mx-auto grid min-h-[650px] max-w-6xl items-center gap-14 px-5 py-20 sm:px-8 md:grid-cols-[1.1fr_.9fr] md:py-28">
+                <div class="reveal">
+                    <span class="inline-flex items-center gap-2 rounded-full border border-violet/15 bg-white/80 px-4 py-2 text-xs font-bold uppercase tracking-[.16em] text-violet shadow-sm">
+                        <span class="h-2 w-2 rounded-full bg-emerald-400 soft-pulse"></span>
+                        Student · Aspiring developer
+                    </span>
+                    <h1 class="mt-7 max-w-2xl text-5xl font-extrabold leading-[1.08] tracking-[-.055em] text-ink sm:text-6xl lg:text-7xl">
+                        Hello, I am<br><span class="bg-gradient-to-r from-violet to-[#a16cea] bg-clip-text text-transparent">Kirthikaa</span><span class="text-violet">.</span>
+                    </h1>
+                    <p class="mt-6 max-w-xl text-lg leading-8 text-muted">
+                        Welcome to my personal portfolio website. I am a student interested in web development and programming. I enjoy learning new technologies and improving my skills.
+                    </p>
+                    <div class="mt-9 flex flex-wrap items-center gap-4">
+                        <a href="#about" class="inline-flex items-center gap-3 rounded-full bg-violet px-6 py-3.5 text-sm font-bold text-white shadow-xl shadow-violet/20 transition hover:-translate-y-1 hover:bg-[#6245d8]">
+                            Explore my portfolio <span aria-hidden="true">↓</span>
+                        </a>
+                        <a href="#contact" class="rounded-full px-5 py-3.5 text-sm font-bold text-ink transition hover:bg-white">Get in touch <span class="text-violet" aria-hidden="true">↗</span></a>
+                    </div>
+                    <div class="mt-12 flex items-center gap-4">
+                        <div class="flex -space-x-2" aria-hidden="true">
+                            <span class="grid h-9 w-9 place-items-center rounded-full border-2 border-[#f7f8fc] bg-violet/10 text-xs font-bold text-violet">H</span>
+                            <span class="grid h-9 w-9 place-items-center rounded-full border-2 border-[#f7f8fc] bg-mint text-xs font-bold text-emerald-800">C</span>
+                            <span class="grid h-9 w-9 place-items-center rounded-full border-2 border-[#f7f8fc] bg-amber-100 text-xs font-bold text-amber-700">P</span>
+                        </div>
+                        <p class="text-sm font-medium text-muted">Curious mind. <span class="font-bold text-ink">Always learning.</span></p>
+                    </div>
+                </div>
+
+                <div class="reveal relative mx-auto w-full max-w-[420px]">
+                    <div class="absolute -left-7 top-16 h-28 w-28 rounded-[2rem] bg-mint/80 blur-[1px]"></div>
+                    <div class="absolute -right-5 bottom-16 h-24 w-24 rounded-full bg-violet/15"></div>
+                    <div class="float relative rounded-[2.5rem] border border-white/80 bg-white/60 p-4 shadow-card backdrop-blur-sm">
+                        <div class="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-[#e7e2ff] via-[#f2efff] to-[#d8f6ea]">
+                            <div class="absolute inset-0 bg-[radial-gradient(circle_at_80%_15%,rgba(255,255,255,.9),transparent_35%)]"></div>
+                            <img src="../assets/profile.png.png" alt="Portrait of Kirthikaa" class="relative aspect-[4/4.5] w-full object-cover object-center" onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden')">
+                            <div class="hidden aspect-[4/4.5] flex items-center justify-center" aria-hidden="true">
+                                <span class="grid h-44 w-44 place-items-center rounded-full border-[14px] border-white/70 bg-violet text-6xl font-extrabold tracking-tight text-white shadow-2xl">KS</span>
+                            </div>
+                            <div class="absolute inset-x-4 bottom-4 rounded-2xl border border-white/70 bg-white/85 p-4 shadow-lg backdrop-blur-md">
+                                <div class="flex items-center justify-between gap-3">
+                                    <div><p class="text-xs font-semibold uppercase tracking-[.15em] text-muted">A little about me</p><p class="mt-1 font-bold text-ink">Growing through every project</p></div>
+                                    <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-violet/10 text-xl text-violet" aria-hidden="true">✦</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="absolute -left-10 top-8 hidden items-center gap-2 rounded-2xl border border-white bg-white px-4 py-3 text-sm font-bold text-ink shadow-card sm:flex">
+                        <span class="text-lg text-violet" aria-hidden="true">✧</span> Keep learning
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="scroll-mt-24 py-24 sm:py-28">
+            <div class="mx-auto max-w-6xl px-5 sm:px-8">
+                <div class="reveal mb-12 max-w-2xl">
+                    <p class="text-xs font-extrabold uppercase tracking-[.2em] text-violet">Get to know me</p>
+                    <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">A little about <span class="text-violet">me</span></h2>
+                </div>
+                <div class="grid gap-6 md:grid-cols-[1.05fr_.95fr]">
+                    <article class="reveal rounded-[2rem] border border-slate-200/80 bg-white p-7 shadow-card sm:p-9">
+                        <div class="mb-7 grid h-12 w-12 place-items-center rounded-2xl bg-violet/10 text-2xl text-violet" aria-hidden="true">✦</div>
+                        <h3 class="text-xl font-extrabold">About Me</h3>
+                        <p class="mt-4 leading-7 text-muted">My name is Kirthikaa. I am a college student passionate about technology and software development. My goal is to become a successful software developer.</p>
+                        <div class="mt-8 flex items-center gap-3 border-t border-slate-100 pt-6">
+                            <span class="grid h-10 w-10 place-items-center rounded-full bg-mint text-emerald-800" aria-hidden="true">↗</span>
+                            <p class="text-sm font-semibold text-ink">Building skills, one step at a time.</p>
+                        </div>
+                    </article>
+                    <article class="reveal rounded-[2rem] bg-ink p-7 text-white shadow-card sm:p-9">
+                        <div class="mb-7 grid h-12 w-12 place-items-center rounded-2xl bg-white/10 text-2xl text-mint" aria-hidden="true">&lt;/&gt;</div>
+                        <h3 class="text-xl font-extrabold">My Skills</h3>
+                        <p class="mt-2 text-sm leading-6 text-slate-300">Tools and strengths I am building on.</p>
+                        <ul class="mt-6 flex flex-wrap gap-3">
+                            <li class="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm font-semibold">HTML</li>
+                            <li class="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm font-semibold">Python</li>
+                            <li class="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm font-semibold">C Programming</li>
+                            <li class="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm font-semibold">Communication Skills</li>
+                        </ul>
+                        <div class="mt-8 h-px bg-white/10"></div>
+                        <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
+                            <a class="text-sm font-semibold text-slate-300 transition hover:text-mint" href="https://github.com/KIRTHIKAA-S" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                            <a class="text-sm font-semibold text-slate-300 transition hover:text-mint" href="https://www.linkedin.com/in/kirthikaa-selvakannan-a996852b1" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                            <a class="text-sm font-semibold text-mint transition hover:text-white" href="../docs/KIRTHIKAA.%20S.pdf" download>Download Resume <span aria-hidden="true">↓</span></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="scroll-mt-24 bg-[#efeff8] py-24 sm:py-28">
+            <div class="mx-auto max-w-6xl px-5 sm:px-8">
+                <div class="reveal mb-10 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+                    <div>
+                        <p class="text-xs font-extrabold uppercase tracking-[.2em] text-violet">My journey so far</p>
+                        <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">Educational <span class="text-violet">qualifications</span></h2>
+                    </div>
+                    <p class="max-w-sm text-sm leading-6 text-muted">Every stage has helped me grow and move closer to my goals.</p>
+                </div>
+                <div class="reveal overflow-hidden rounded-[2rem] border border-white bg-white shadow-card">
+                    <div class="overflow-x-auto">
+                        <table class="w-full min-w-[650px] border-collapse text-left">
+                            <thead>
+                                <tr class="bg-ink text-xs uppercase tracking-[.13em] text-slate-300">
+                                    <th class="px-6 py-5 font-bold sm:px-8">Qualification</th>
+                                    <th class="px-6 py-5 font-bold">Institution</th>
+                                    <th class="px-6 py-5 font-bold">Year</th>
+                                    <th class="px-6 py-5 font-bold">Percentage</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-100 text-sm">
+                                <tr class="transition hover:bg-violet/[.035]">
+                                    <td class="px-6 py-5 font-bold sm:px-8">10th</td><td class="px-6 py-5 text-muted">PON VIDYASHRAM</td><td class="px-6 py-5 text-muted">2021</td><td class="px-6 py-5 font-bold text-violet">88.4</td>
+                                </tr>
+                                <tr class="transition hover:bg-violet/[.035]">
+                                    <td class="px-6 py-5 font-bold sm:px-8">12th</td><td class="px-6 py-5 text-muted">VELAMMAL BODHI CAMPUS</td><td class="px-6 py-5 text-muted">2023</td><td class="px-6 py-5 font-bold text-violet">71.3</td>
+                                </tr>
+                                <tr class="transition hover:bg-violet/[.035]">
+                                    <td class="px-6 py-5 font-bold sm:px-8">College</td><td class="px-6 py-5 text-muted">RAJALAKSHMI INSTITUTE OF TECHNOLOGY</td><td class="px-6 py-5 text-muted">2027</td><td class="px-6 py-5 font-bold text-violet">77</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="scroll-mt-24 py-24 sm:py-28">
+            <div class="mx-auto max-w-6xl px-5 sm:px-8">
+                <div class="reveal grid overflow-hidden rounded-[2.25rem] bg-ink shadow-card md:grid-cols-[.9fr_1.1fr]">
+                    <div class="relative overflow-hidden p-8 text-white sm:p-12">
+                        <div class="absolute -bottom-24 -left-20 h-64 w-64 rounded-full bg-violet/30 blur-3xl"></div>
+                        <div class="relative">
+                            <p class="text-xs font-extrabold uppercase tracking-[.2em] text-mint">Say hello</p>
+                            <h2 class="mt-4 text-4xl font-extrabold tracking-tight sm:text-5xl">Contact <span class="text-mint">me.</span></h2>
+                            <p class="mt-5 max-w-sm leading-7 text-slate-300">Have a question or want to connect? Send me a message using the form.</p>
+                            <div class="mt-10 flex items-center gap-3 text-sm font-semibold text-slate-200">
+                                <span class="grid h-10 w-10 place-items-center rounded-full bg-white/10 text-mint" aria-hidden="true">✉</span>
+                                I would love to hear from you.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-8 sm:p-12">
+                        <form action="#" method="post" class="space-y-5">
+                            <div>
+                                <label for="name" class="mb-2 block text-sm font-bold text-ink">Name</label>
+                                <input class="w-full rounded-xl border border-slate-200 bg-[#fafafe] px-4 py-3.5 text-sm text-ink outline-none transition placeholder:text-slate-400 focus:border-violet focus:ring-4 focus:ring-violet/10" type="text" id="name" name="name" autocomplete="name" placeholder="Your name" required>
+                            </div>
+                            <div>
+                                <label for="email" class="mb-2 block text-sm font-bold text-ink">Email</label>
+                                <input class="w-full rounded-xl border border-slate-200 bg-[#fafafe] px-4 py-3.5 text-sm text-ink outline-none transition placeholder:text-slate-400 focus:border-violet focus:ring-4 focus:ring-violet/10" type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+                            </div>
+                            <div>
+                                <label for="message" class="mb-2 block text-sm font-bold text-ink">Message</label>
+                                <textarea class="w-full resize-y rounded-xl border border-slate-200 bg-[#fafafe] px-4 py-3.5 text-sm text-ink outline-none transition placeholder:text-slate-400 focus:border-violet focus:ring-4 focus:ring-violet/10" id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+                            </div>
+                            <button class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-violet px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-violet/20 transition hover:-translate-y-0.5 hover:bg-[#6245d8] sm:w-auto" type="submit">Submit message <span aria-hidden="true">↗</span></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-slate-200/80 bg-white">
+        <div class="mx-auto flex max-w-6xl flex-col gap-3 px-5 py-7 text-center text-sm text-muted sm:flex-row sm:items-center sm:justify-between sm:px-8 sm:text-left">
+            <p class="font-semibold text-ink">Thank you for visiting my portfolio!</p>
+            <p>Created by Kirthikaa S <span class="text-violet" aria-hidden="true">✦</span></p>
+        </div>
+    </footer>
+
+    <script>
+        const menuButton = document.getElementById("menu-button");
+        const mobileMenu = document.getElementById("mobile-menu");
+
+        menuButton.addEventListener("click", () => {
+            const isExpanded = menuButton.getAttribute("aria-expanded") === "true";
+            menuButton.setAttribute("aria-expanded", String(!isExpanded));
+            menuButton.setAttribute("aria-label", isExpanded ? "Open navigation menu" : "Close navigation menu");
+            mobileMenu.classList.toggle("hidden", isExpanded);
+        });
+
+        mobileMenu.querySelectorAll("a").forEach((link) => {
+            link.addEventListener("click", () => {
+                mobileMenu.classList.add("hidden");
+                menuButton.setAttribute("aria-expanded", "false");
+                menuButton.setAttribute("aria-label", "Open navigation menu");
+            });
+        });
+
+        if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            const observer = new IntersectionObserver((entries, currentObserver) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("is-visible");
+                        currentObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12 });
+            document.querySelectorAll(".reveal").forEach((element) => observer.observe(element));
+        } else {
+            document.querySelectorAll(".reveal").forEach((element) => element.classList.add("is-visible"));
+        }
+    </script>
+</body>
+</html>
